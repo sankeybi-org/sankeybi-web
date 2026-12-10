@@ -1,0 +1,13 @@
+Source,Target,Flow type,Value
+Orchard,Shop,Apples,4200
+Orchard,Warehouse,Apples,3100
+Plantation,Shop,Bananas,3600
+Plantation,Warehouse,Bananas,2800
+Warehouse,Shop,Apples,3100
+Warehouse,Shop,Bananas,2800
+Shop,Online,Apples,2900
+Shop,In person,Apples,3900
+Shop,Spoiled,Apples,500
+Shop,Online,Bananas,2200
+Shop,In person,Bananas,3300
+Shop,Spoiled,Bananas,900

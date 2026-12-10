@@ -15,7 +15,6 @@ import { arranged, effectiveSettings, requestArrange, store, type AppState } fro
 import { dragCallbacks, holdGrid } from "./editing";
 import { applyHighlight, attachHighlight, clearHighlight } from "./highlight";
 import { focusNode, mountEditors } from "./editors";
-import { SAMPLES, loadSample } from "./samples";
 import { createTooltips, installTipStyles } from "./tooltip";
 import { withSafeguards } from "../data/safeguards";
 import { forgetSession, rememberedSession, restoreSession } from "./projectUi";
@@ -156,7 +155,6 @@ function drawEmpty(s: AppState): void {
     // With nothing to draw there is no page to show: the message is a card that fits its own text.
     areaEl.classList.add("is-empty");
     if (!s.imported) {
-        const sample = SAMPLES[0];
         emptyEl.append(h("div", { class: "box" },
             h("h1", {}, "Draw a flow diagram from your data"),
             h("p", {}, "Import a file, paste cells from Excel, or point to a data URL. Then map your columns to Source, Target and Value. Everything stays in your browser."),
@@ -165,7 +163,7 @@ function drawEmpty(s: AppState): void {
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "paste" }) }, icon(ICONS.paste, 14), "Paste data"),
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "url" }) }, icon(ICONS.link, 14), "Data URL"),
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "project" }) }, icon(ICONS.save, 14), "Open a project"),
-                sample ? h("button", { class: "btn", type: "button", onClick: () => loadSample(sample) }, "Load demo data") : null),
+                h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "samples" }) }, "Load demo data")),
             restoreOffer()));
     } else {
         emptyEl.append(h("div", { class: "box" }, h("h1", {}, "Nothing to draw yet"), h("p", {}, s.built?.blocked ?? "")));

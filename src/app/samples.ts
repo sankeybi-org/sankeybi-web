@@ -14,10 +14,8 @@ const ABOUT: Record<string, About> = {
         about: "Detailed fuel types, ports and ordering set in the data. Starts on the Baseline scenario; change the Scenario filter to compare.",
         filters: [{ column: "Scenario", kind: "values", include: ["Baseline"] }]
     },
-    Energy_example: { title: "Energy system (English)", about: "Six sources, a grid, heat and hydrogen, coloured with the energy palette.", order: 1 },
-    Swedish_electricity: { title: "Swedish electricity", about: "Production to use, with semicolons and Swedish names.", order: 2 },
-    Water: { title: "Water use", about: "Abstraction, supply and use, with ports and ordering set in the data.", order: 3 },
-    Forest_biomass_Swedish: { title: "Forest biomass", about: "A dense diagram with hand-set ports.", order: 4 }
+    SankeyBIExampleDataSimple: { title: "Energy system, one scenario", about: "A national energy flow with a loop: electricity from combined heat and power back into the grid.", order: 1 },
+    SankeyBIExampleDataStarter: { title: "Starter: fruit supply chain", about: "A small example to learn the fields: an orchard and a plantation supply a shop and a warehouse.", order: 2 }
 };
 
 export interface Sample { id: string; title: string; about: string; csv: string; filters?: Filter[] }
