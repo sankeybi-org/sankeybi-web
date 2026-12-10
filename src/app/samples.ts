@@ -40,9 +40,9 @@ const DESIGN_SETTINGS: Record<string, string | number | boolean> = {
 
 export const SAMPLES: Sample[] = [
     {
-        id: "SankeyBIExampleData", kind: "raw", title: "Energy system, two scenarios",
-        about: "Detailed fuel types, ports and ordering set in the data. Starts on the Baseline scenario; change the Scenario filter to compare.",
-        csv: fileText(files, "SankeyBIExampleData.csv"), filters: BASELINE
+        id: "SankeyBIExampleDataStarter", kind: "raw", title: "Starter: fruit supply chain",
+        about: "A small example to learn the fields: an orchard and a plantation supply a shop and a warehouse.",
+        csv: fileText(files, "SankeyBIExampleDataStarter.csv")
     },
     {
         id: "SankeyBIExampleDataSimple", kind: "raw", title: "Energy system, one scenario",
@@ -50,9 +50,9 @@ export const SAMPLES: Sample[] = [
         csv: fileText(files, "SankeyBIExampleDataSimple.csv")
     },
     {
-        id: "SankeyBIExampleDataStarter", kind: "raw", title: "Starter: fruit supply chain",
-        about: "A small example to learn the fields: an orchard and a plantation supply a shop and a warehouse.",
-        csv: fileText(files, "SankeyBIExampleDataStarter.csv")
+        id: "SankeyBIExampleData", kind: "raw", title: "Energy system, two scenarios",
+        about: "Detailed fuel types, ports and ordering set in the data. Starts on the Baseline scenario; change the Scenario filter to compare.",
+        csv: fileText(files, "SankeyBIExampleData.csv"), filters: BASELINE
     },
     {
         id: "SankeyBIExampleDesignSimple", kind: "design", title: "Energy system, one scenario, finished design",
