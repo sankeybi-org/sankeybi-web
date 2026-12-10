@@ -6,7 +6,7 @@ browser, makes no network requests of its own, and is a pure static site served 
 Features: data import (CSV, JSON, paste, data URL), field wells, the full format pane and editors, a project file,
 and exports (SVG, PNG, an embeddable standalone script). Docs: [data and fields](docs/data-and-fields.md), [format pane and editing](docs/format-pane-and-editing.md),
 [the project file](docs/project-file.md), [exports](docs/exports.md), [performance](docs/performance.md),
-[licences of everything it contains](THIRD_PARTY_NOTICES.md). Open items: [TODO.md](TODO.md).
+[licences of everything it contains](THIRD_PARTY_NOTICES.md).
 
 ## How to run it
 

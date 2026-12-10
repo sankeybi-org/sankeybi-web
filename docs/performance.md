@@ -93,7 +93,7 @@ measured with the tools available either; `__sankeybi.bench.run` measures painti
 The crossing detection in `layers.ts` compares every pair of routes. Bucketing routes by the grid cells they pass
 through would make it close to linear for typical diagrams and remove the need for the safeguard and the low route
 limit. The engine is copied verbatim and never edited here, so this belongs in `sankeybi` and arrives with the
-next `npm run sync-engine`. Noted in `TODO.md`.
+next `npm run sync-engine`.
 
 ## Bundle sizes (production build)
 
