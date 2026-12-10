@@ -52,7 +52,8 @@ export const SAMPLES: Sample[] = [
             "legend.position": "Left", "numbers.units": "TWh", "numbers.autoDecimals": false,
             "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true,
             "nodeShapes.showArrows": true, "nodeShapes.heads": true, "nodeShapes.tails": true,
-            "nodeShapes.shape": "None", "nodeShapes.showShapes": false, "nodeShapes.minWidth": 6, "nodeShapes.minHeight": 9
+            "nodeShapes.shape": "None", "nodeShapes.showShapes": false, "nodeShapes.minWidth": 6, "nodeShapes.minHeight": 9,
+            "corridors.straighten": 100
         }
     }
 ];
