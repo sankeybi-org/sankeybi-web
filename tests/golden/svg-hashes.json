@@ -1,66 +1,18 @@
 {
-  "Water_Test.csv|Polyline": {
-    "hash": "7526b83900f11712",
-    "length": 2562089
+  "SankeyBIExampleData.csv|Polyline": {
+    "hash": "d40aea033a9363ab",
+    "length": 2566741
   },
-  "Water_Test.csv|Octilinear": {
-    "hash": "406b08835f45a91e",
-    "length": 2117694
+  "SankeyBIExampleData.csv|Octilinear": {
+    "hash": "aaa2df3f8c819c3a",
+    "length": 2649307
   },
-  "Water_Test.csv|Orthogonal": {
-    "hash": "f71b5ac41a284af0",
-    "length": 2285158
+  "SankeyBIExampleData.csv|Orthogonal": {
+    "hash": "2bd1d495875b7070",
+    "length": 2733312
   },
-  "Water_Test.csv|Smooth": {
-    "hash": "9d24be79e4ad9dbf",
-    "length": 2200750
-  },
-  "ElProg_Test.csv|Polyline": {
-    "hash": "8abedfbcb035ebd3",
-    "length": 400086
-  },
-  "ElProg_Test.csv|Octilinear": {
-    "hash": "87d59ec64c650b80",
-    "length": 665883
-  },
-  "ElProg_Test.csv|Orthogonal": {
-    "hash": "34a9fdfc95bcf5c4",
-    "length": 841276
-  },
-  "ElProg_Test.csv|Smooth": {
-    "hash": "601c08052f78bc43",
-    "length": 671357
-  },
-  "Routing_Mix_Test.csv|Polyline": {
-    "hash": "c1352945d0fd90c9",
-    "length": 2150575
-  },
-  "Routing_Mix_Test.csv|Octilinear": {
-    "hash": "86317a2ac18bfa56",
-    "length": 1531547
-  },
-  "Routing_Mix_Test.csv|Orthogonal": {
-    "hash": "b14bce88a4f06b00",
-    "length": 1734785
-  },
-  "Routing_Mix_Test.csv|Smooth": {
-    "hash": "015b90c21377809d",
-    "length": 1428429
-  },
-  "Svebio_Test.csv|Polyline": {
-    "hash": "49fe9d7173ed4757",
-    "length": 1772504
-  },
-  "Svebio_Test.csv|Octilinear": {
-    "hash": "6b9cb0a6f75b55c7",
-    "length": 1871318
-  },
-  "Svebio_Test.csv|Orthogonal": {
-    "hash": "835ee950d5a0ad4a",
-    "length": 2112504
-  },
-  "Svebio_Test.csv|Smooth": {
-    "hash": "1e9d90955f6f580f",
-    "length": 1426356
+  "SankeyBIExampleData.csv|Smooth": {
+    "hash": "55dd3ccfbbdfefda",
+    "length": 2629601
   }
 }

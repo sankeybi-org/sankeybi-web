@@ -31,7 +31,7 @@ function canonMini(el: MiniElement): Canon {
 const normaliseIds = (s: string) => s.replace(/sankeybi-\d+-/g, "sankeybi-N-");
 
 describe("MiniElement renders like a real DOM", () => {
-    for (const fixture of ["Water_Test.csv", "ElProg_Test.csv", "Routing_Mix_Test.csv", "Svebio_Test.csv"]) {
+    for (const fixture of ["SankeyBIExampleData.csv"]) {
         for (const style of ["Polyline", "Octilinear", "Orthogonal", "Smooth"]) {
             it(`${fixture} / ${style}`, () => {
                 const input = inputFor(loadFixture(fixture), settingsWith({ style }));

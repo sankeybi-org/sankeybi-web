@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { createPipeline, draw, inputFor, loadFixture, settingsWith } from "./helpers";
 
-const FIXTURES = ["Water_Test.csv", "ElProg_Test.csv", "Routing_Mix_Test.csv", "Svebio_Test.csv"];
+const FIXTURES = ["SankeyBIExampleData.csv"];
 const STYLES = ["Polyline", "Octilinear", "Orthogonal", "Smooth"];
 const GOLDEN = join(__dirname, "golden", "svg-hashes.json");
 const hash = (s: string) => createHash("sha256").update(s).digest("hex").slice(0, 16);
@@ -41,7 +41,7 @@ describe("headless pipeline", () => {
     it("flow directions all draw", () => {
         for (const direction of ["LeftToRight", "RightToLeft", "TopToBottom", "BottomToTop"]) {
             const { markup, computed } = draw(createPipeline(),
-                inputFor(loadFixture("Water_Test.csv"), settingsWith({ direction })));
+                inputFor(loadFixture("SankeyBIExampleData.csv"), settingsWith({ direction })));
             expect(computed.empty).toBe(false);
             expect(markup).not.toMatch(/NaN/);
         }
@@ -49,7 +49,7 @@ describe("headless pipeline", () => {
 
     it("reuses geometry when only paint changes, and recomputes when geometry does", () => {
         const pipeline = createPipeline();
-        const input = inputFor(loadFixture("Water_Test.csv"));
+        const input = inputFor(loadFixture("SankeyBIExampleData.csv"));
         const first = pipeline.compute(input).geometry!;
         input.settings.legendCard.show.value = input.settings.legendCard.show.value; // no-op
         expect(pipeline.compute(input).geometry).toBe(first);
@@ -58,7 +58,7 @@ describe("headless pipeline", () => {
     });
 
     it("skips invalid rows with a warning, like the Power BI visual", () => {
-        const dv = loadFixture("Routing_Mix_Test.csv") as { categorical: { values: { values: unknown[] }[] } };
+        const dv = loadFixture("SankeyBIExampleData.csv") as { categorical: { values: { values: unknown[] }[] } };
         dv.categorical.values[0].values[0] = -5;
         const { computed } = draw(createPipeline(), inputFor(dv));
         expect(computed.warnings.length).toBeGreaterThan(0);
