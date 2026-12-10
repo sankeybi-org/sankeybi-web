@@ -41,7 +41,7 @@ Needs Node 20 or newer (developed on Node 24).
 | `src/web/miniDom.ts` | The tiny DOM the renderer paints into inside the Worker; escapes all text. |
 | `src/web/interactionSwitch.ts` | Records drag handles in the Worker; the page replays them through the engine's real drag code. |
 | `src/web/settingsValues.ts` | The settings model as plain JSON values and back (Worker messages, project file). |
-| `tests/` | Vitest tests, fixtures (`tests/data`) and golden SVG hashes (`tests/golden`). |
+| `tests/` | Vitest tests (they draw the sample files in `src/app/samples`) and golden SVG hashes (`tests/golden`). |
 
 ## Keeping the engine in step with the Power BI visual
 

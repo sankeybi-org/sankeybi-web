@@ -17,7 +17,7 @@ export function newSvg(): SVGSVGElement {
 }
 
 export function loadFixture(name: string): unknown {
-    return dataViewFromCsvText(readFileSync(join(__dirname, "data", name), "utf8"));
+    return dataViewFromCsvText(readFileSync(join(__dirname, "..", "src", "app", "samples", name), "utf8"));
 }
 
 export function settingsWith(overrides: { style?: string; direction?: string } = {}): VisualFormattingSettingsModel {

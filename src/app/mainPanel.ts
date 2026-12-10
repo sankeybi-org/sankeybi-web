@@ -15,9 +15,7 @@ import { arranged, effectiveSettings, requestArrange, store, type AppState } fro
 import { dragCallbacks, holdGrid } from "./editing";
 import { applyHighlight, attachHighlight, clearHighlight } from "./highlight";
 import { focusNode, mountEditors } from "./editors";
-import { SAMPLES } from "./samples";
-import { importText } from "../data/importers";
-import { loadImport } from "./state";
+import { SAMPLES, loadSample } from "./samples";
 import { createTooltips, installTipStyles } from "./tooltip";
 import { withSafeguards } from "../data/safeguards";
 import { forgetSession, rememberedSession, restoreSession } from "./projectUi";
@@ -167,7 +165,7 @@ function drawEmpty(s: AppState): void {
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "paste" }) }, icon(ICONS.paste, 14), "Paste data"),
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "url" }) }, icon(ICONS.link, 14), "Data URL"),
                 h("button", { class: "btn", type: "button", onClick: () => openImport({ tab: "project" }) }, icon(ICONS.save, 14), "Open a project"),
-                sample ? h("button", { class: "btn", type: "button", onClick: () => loadImport(importText(sample.csv), { kind: "sample", name: sample.title }) }, "Try a sample") : null),
+                sample ? h("button", { class: "btn", type: "button", onClick: () => loadSample(sample) }, "Load demo data") : null),
             restoreOffer()));
     } else {
         emptyEl.append(h("div", { class: "box" }, h("h1", {}, "Nothing to draw yet"), h("p", {}, s.built?.blocked ?? "")));

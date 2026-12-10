@@ -10,7 +10,7 @@ import { forgetSession, openProjectFile, rememberedSession, restoreSession } fro
 import { startPolling, stopPolling } from "./refresh";
 import { clear, h, icon, ICONS } from "./dom";
 import { renderGrid } from "./dataPreview";
-import { SAMPLES } from "./samples";
+import { SAMPLES, loadSample } from "./samples";
 
 type Tab = "file" | "paste" | "url" | "samples" | "project";
 
@@ -150,7 +150,7 @@ function panel(): HTMLElement {
         h("button", {
             class: "sample", type: "button", onClick: () => {
                 stopPolling();
-                loadImport(importText(s.csv), { kind: "sample", name: s.title });
+                loadSample(s);
                 dialog?.close();
             }
         }, h("b", {}, s.title), h("span", {}, s.about))));
