@@ -50,7 +50,8 @@ export const SAMPLES: Sample[] = [
         csv: fileText(files, "SankeyBIExampleDataSimple.csv"), layout: fileText(layouts, "SankeyBIExampleDesignSimple.layout.json"),
         settings: {
             "legend.position": "Left", "numbers.units": "TWh", "numbers.autoDecimals": false,
-            "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true
+            "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true,
+            "nodeShapes.showArrows": true, "nodeShapes.heads": true, "nodeShapes.tails": true
         }
     }
 ];
