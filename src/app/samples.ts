@@ -28,6 +28,16 @@ const fileText = (all: Record<string, string>, name: string): string => {
 
 const BASELINE: Filter[] = [{ column: "Scenario", kind: "values", include: ["Baseline"] }];
 
+// One finished look, shared by the energy designs (the two data sets have the same nodes and routes).
+const DESIGN_LAYOUT = fileText(layouts, "SankeyBIExampleDesign.layout.json");
+const DESIGN_SETTINGS: Record<string, string | number | boolean> = {
+    "legend.position": "Left", "numbers.units": "TWh", "numbers.autoDecimals": false,
+    "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true,
+    "nodeShapes.showArrows": true, "nodeShapes.heads": true, "nodeShapes.tails": true,
+    "nodeShapes.shape": "None", "nodeShapes.showShapes": false, "nodeShapes.minWidth": 6, "nodeShapes.minHeight": 9,
+    "corridors.straighten": 100
+};
+
 export const SAMPLES: Sample[] = [
     {
         id: "SankeyBIExampleData", kind: "raw", title: "Energy system, two scenarios",
@@ -45,16 +55,14 @@ export const SAMPLES: Sample[] = [
         csv: fileText(files, "SankeyBIExampleDataStarter.csv")
     },
     {
-        id: "SankeyBIExampleDesignSimple", kind: "design", title: "Energy system, finished design",
+        id: "SankeyBIExampleDesignSimple", kind: "design", title: "Energy system, one scenario, finished design",
         about: "The one-scenario energy data with every node and route placed by hand. Switch to Edit to move things.",
-        csv: fileText(files, "SankeyBIExampleDataSimple.csv"), layout: fileText(layouts, "SankeyBIExampleDesignSimple.layout.json"),
-        settings: {
-            "legend.position": "Left", "numbers.units": "TWh", "numbers.autoDecimals": false,
-            "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true,
-            "nodeShapes.showArrows": true, "nodeShapes.heads": true, "nodeShapes.tails": true,
-            "nodeShapes.shape": "None", "nodeShapes.showShapes": false, "nodeShapes.minWidth": 6, "nodeShapes.minHeight": 9,
-            "corridors.straighten": 100
-        }
+        csv: fileText(files, "SankeyBIExampleDataSimple.csv"), layout: DESIGN_LAYOUT, settings: DESIGN_SETTINGS
+    },
+    {
+        id: "SankeyBIExampleDesignComplex", kind: "design", title: "Energy system, two scenarios, finished design",
+        about: "The detailed fuel types with the same layout and look. Starts on the Baseline scenario; change the Scenario filter to compare.",
+        csv: fileText(files, "SankeyBIExampleData.csv"), filters: BASELINE, layout: DESIGN_LAYOUT, settings: DESIGN_SETTINGS
     }
 ];
 
