@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.vite/
+coverage/
+dist-embed/
+dist-test/
+src/export/embedRuntime.generated.ts
+src/export/embedInfo.generated.ts

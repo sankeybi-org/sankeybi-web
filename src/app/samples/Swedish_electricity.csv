@@ -1,0 +1,22 @@
+Source,Target,Value,FlowType,FlowColour,FlowDisplayOrder,SourcePort,TargetPort,SourceOrder,TargetOrder
+Vattenkraft,Nettoproduktion,67,Produktion,#0A9DA6,1,,,1,6
+Vindkraft,Nettoproduktion,47,Produktion,#0A9DA6,1,,,3,6
+Kärnkraft,Nettoproduktion,53,Produktion,#0A9DA6,1,,,8,6
+Solkraft,Nettoproduktion,9,Produktion,#0A9DA6,1,,,9,6
+Kraftvärme i fjärrvärmesystem,Nettoproduktion,7,Produktion,#0A9DA6,1,,,11,6
+Kraftvärme i industri,Nettoproduktion,6,Produktion,#0A9DA6,1,,,17,6
+Kondenskraft,Nettoproduktion,0.02,Kondenskraft,#C8C8C8,2,,,18,6
+Nettoproduktion,Egenanvändning för energiproduktion,3,Produktion,#0A9DA6,1,South,North,6,15
+Nettoproduktion,Nettoanvändning,148,Användning,#F07C98,3,,,6,4
+Nettoproduktion,Nettoexport,39,Användning,#F07C98,3,,North,6,12
+Nettoanvändning,Slutlig elanvändning,132,Användning,#F07C98,3,,,4,5
+Nettoanvändning,Raffinaderier med mera,1,Användning,#F07C98,3,,North,4,16
+Nettoanvändning,Fjärrvärme,4,Användning,#F07C98,3,,North,4,14
+Nettoanvändning,Överföringsförluster,11,Användning,#F07C98,3,,North,4,10
+Slutlig elanvändning,"Bostad, service med mera",64,Användning,#F07C98,3,,,5,2
+Slutlig elanvändning,"Bostad, service med mera",4,Varav egenanvändning,#D81B4A,4,,,5,2
+Slutlig elanvändning,Industri,44,Användning,#F07C98,3,,,5,7
+Slutlig elanvändning,Industri,6,Varav vätgas/elektrobränslen,#B0123C,5,,,5,7
+Slutlig elanvändning,Industri,6,Varav egenanvändning,#D81B4A,4,,,5,7
+Slutlig elanvändning,Transport,7.5,Användning,#F07C98,3,,,5,13
+Slutlig elanvändning,Transport,0.5,Varav egenanvändning,#D81B4A,4,,,5,13

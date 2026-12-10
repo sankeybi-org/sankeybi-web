@@ -1,0 +1,17 @@
+From,To,Amount,Carrier
+Solar,Electricity grid,38,Solar
+Wind,Electricity grid,120,Wind
+Water,Electricity grid,64,Water
+Nuclear,Electricity grid,92,Nuclear
+Fossil,Electricity grid,45,Fossil
+Biofuel,Electricity grid,22,Biofuel
+Biofuel,District heat,58,Biofuel
+Fossil,District heat,20,Fossil
+Electricity grid,Industry,140,Electricity
+Electricity grid,Households,95,Electricity
+Electricity grid,Transport,18,Electricity
+Electricity grid,Electrolysers,28,Electricity
+Electrolysers,Industry,16,RFNBO
+Electrolysers,Transport,6,RFNBO
+District heat,Households,64,Heat
+District heat,Industry,14,Heat

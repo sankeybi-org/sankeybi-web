@@ -1,0 +1,256 @@
+Scenario,Source,Target,Value,FlowType,FlowColour,FlowDisplayOrder,SourcePort,TargetPort,SourceOrder,TargetOrder
+Lokal miljöhänsyn,Primär värme,Värmenät 1,6,Värme,#C4516C,1,,,5,7
+Lokal miljöhänsyn,Kärnbränsle,Kärnkraft,165,Kärnbränsle,#EE7D48,4,,,10,11
+Lokal miljöhänsyn,Primär vindkraft,Elproduktion,114,Vind,#043F4B,7,,,14,16
+Lokal miljöhänsyn,Primär vattenkraft,Elproduktion,66,Vatten,#7AC8D6,6,,,17,16
+Lokal miljöhänsyn,Primär solkraft,Elproduktion,15,Sol,#FCDFA6,8,,,20,16
+Lokal miljöhänsyn,Biobränslen,Omvandling,165,Biobränslen,#0A8744,2,,,23,19
+Lokal miljöhänsyn,Biobränslen,Bränslenav,24,Biobränslen,#0A8744,2,,,23,22
+Lokal miljöhänsyn,Biobränslen,Kärnkraft,9,Biobränslen,#0A8744,2,,,23,11
+Lokal miljöhänsyn,Fossila bränslen,Kärnkraft,3,Fossila bränslen,#7B2213,3,,,25,11
+Lokal miljöhänsyn,Fossila bränslen,Omvandling,3,Fossila bränslen,#7B2213,3,,,25,19
+Lokal miljöhänsyn,Fossila bränslen,Bränslenav,15,Fossila bränslen,#7B2213,3,,,25,22
+Lokal miljöhänsyn,Kärnkraft,Förluster kärnkraft,108,Förluster,#F4AA70,9,,South,11,1
+Lokal miljöhänsyn,Kärnkraft,Elnät,60,El,#9D9D9D,5,,,11,13
+Lokal miljöhänsyn,Kärnkraft,Värmenät 2,9,Värme,#C4516C,1,,,11,8
+Lokal miljöhänsyn,Elproduktion,Elnät,195,El,#9D9D9D,5,,,16,13
+Lokal miljöhänsyn,Elnät,Förluster elnät,15,Förluster,#F4AA70,9,,South,13,2
+Lokal miljöhänsyn,Elnät,Värmenät 1,3,El,#9D9D9D,5,,,13,7
+Lokal miljöhänsyn,Elnät,El ut,174,El,#9D9D9D,5,,,13,12
+Lokal miljöhänsyn,Elnät,Omvandling,60,El,#9D9D9D,5,,,13,19
+Lokal miljöhänsyn,Elnät,El export,3,El,#9D9D9D,5,,North,13,27
+Lokal miljöhänsyn,Värmenät 1,Värmenät 2,9,Värme,#C4516C,1,,,7,8
+Lokal miljöhänsyn,Värmenät 2,Förluster värme,3,Förluster,#F4AA70,9,,South,8,4
+Lokal miljöhänsyn,Värmenät 2,Värme ut,21,Värme,#C4516C,1,,,8,9
+Lokal miljöhänsyn,Värme ut,Bostad & service m.m.,18,Värme,#C4516C,1,,,9,6
+Lokal miljöhänsyn,Värme ut,Industri (energiändamål),3,Värme,#C4516C,1,,,9,15
+Lokal miljöhänsyn,El ut,Bostad & service m.m.,99,El,#9D9D9D,5,,,12,6
+Lokal miljöhänsyn,El ut,Industri (energiändamål),60,El,#9D9D9D,5,,,12,15
+Lokal miljöhänsyn,El ut,Inrikes transport,15,El,#9D9D9D,5,,,12,21
+Lokal miljöhänsyn,Omvandling,Förluster omvandling,75,Förluster,#F4AA70,9,,South,19,3
+Lokal miljöhänsyn,Omvandling,Värmenät 2,6,Värme,#C4516C,1,,,19,8
+Lokal miljöhänsyn,Omvandling,Bränslenav,129,Biobränslen,#0A8744,2,,,19,22
+Lokal miljöhänsyn,Omvandling,Bränslenav,15,Vätgas / RFNBO,#00CED1,10,,,19,22
+Lokal miljöhänsyn,Omvandling,Bränslenav,3,Fossila bränslen,#7B2213,3,,,19,22
+Lokal miljöhänsyn,Bränslenav,Bränsle ut,99,Biobränslen,#0A8744,2,,,22,18
+Lokal miljöhänsyn,Bränslenav,Bränsle ut,9,Vätgas / RFNBO,#00CED1,10,,,22,18
+Lokal miljöhänsyn,Bränslenav,Bränsle ut,9,Fossila bränslen,#7B2213,3,,,22,18
+Lokal miljöhänsyn,Bränslenav,Exportnav,54,Biobränslen,#0A8744,2,,North,22,24
+Lokal miljöhänsyn,Bränslenav,Exportnav,6,Vätgas / RFNBO,#00CED1,10,,North,22,24
+Lokal miljöhänsyn,Bränslenav,Exportnav,9,Fossila bränslen,#7B2213,3,,North,22,24
+Lokal miljöhänsyn,Exportnav,Bränsle export,45,Biobränslen,#0A8744,2,South,North,24,28
+Lokal miljöhänsyn,Exportnav,Utrikes transport,9,Biobränslen,#0A8744,2,South,North,24,29
+Lokal miljöhänsyn,Exportnav,Utrikes transport,6,Vätgas / RFNBO,#00CED1,10,South,North,24,29
+Lokal miljöhänsyn,Exportnav,Utrikes transport,9,Fossila bränslen,#7B2213,3,South,North,24,29
+Lokal miljöhänsyn,Bränsle ut,Bostad & service m.m.,15,Biobränslen,#0A8744,2,,,18,6
+Lokal miljöhänsyn,Bränsle ut,Industri (energiändamål),48,Biobränslen,#0A8744,2,,,18,15
+Lokal miljöhänsyn,Bränsle ut,Industri (icke energiändamål),27,Biobränslen,#0A8744,2,,,18,26
+Lokal miljöhänsyn,Bränsle ut,Inrikes transport,9,Biobränslen,#0A8744,2,,,18,21
+Lokal miljöhänsyn,Bränsle ut,Industri (icke energiändamål),6,Vätgas / RFNBO,#00CED1,10,,,18,26
+Lokal miljöhänsyn,Bränsle ut,Inrikes transport,3,Vätgas / RFNBO,#00CED1,10,,,18,21
+Lokal miljöhänsyn,Bränsle ut,Industri (energiändamål),6,Fossila bränslen,#7B2213,3,,,18,15
+Lokal miljöhänsyn,Bränsle ut,Industri (icke energiändamål),3,Fossila bränslen,#7B2213,3,,,18,26
+Globalt miljöperspektiv,Primär värme,Värmenät 1,6,Värme,#C4516C,1,,,5,7
+Globalt miljöperspektiv,Kärnbränsle,Kärnkraft,165,Kärnbränsle,#EE7D48,4,,,10,11
+Globalt miljöperspektiv,Primär vindkraft,Elproduktion,90,Vind,#043F4B,7,,,14,16
+Globalt miljöperspektiv,Primär vattenkraft,Elproduktion,60,Vatten,#7AC8D6,6,,,17,16
+Globalt miljöperspektiv,Primär solkraft,Elproduktion,12,Sol,#FCDFA6,8,,,20,16
+Globalt miljöperspektiv,Biobränslen,Omvandling,195,Biobränslen,#0A8744,2,,,23,19
+Globalt miljöperspektiv,Biobränslen,Bränslenav,30,Biobränslen,#0A8744,2,,,23,22
+Globalt miljöperspektiv,Biobränslen,Kärnkraft,9,Biobränslen,#0A8744,2,,,23,11
+Globalt miljöperspektiv,Fossila bränslen,Kärnkraft,3,Fossila bränslen,#7B2213,3,,,25,11
+Globalt miljöperspektiv,Fossila bränslen,Omvandling,3,Fossila bränslen,#7B2213,3,,,25,19
+Globalt miljöperspektiv,Fossila bränslen,Bränslenav,9,Fossila bränslen,#7B2213,3,,,25,22
+Globalt miljöperspektiv,Kärnkraft,Förluster kärnkraft,108,Förluster,#F4AA70,9,,South,11,1
+Globalt miljöperspektiv,Kärnkraft,Elnät,60,El,#9D9D9D,5,,,11,13
+Globalt miljöperspektiv,Kärnkraft,Värmenät 2,9,Värme,#C4516C,1,,,11,8
+Globalt miljöperspektiv,Elproduktion,Elnät,162,El,#9D9D9D,5,,,16,13
+Globalt miljöperspektiv,Elnät,Förluster elnät,15,Förluster,#F4AA70,9,,South,13,2
+Globalt miljöperspektiv,Elnät,Värmenät 1,3,El,#9D9D9D,5,,,13,7
+Globalt miljöperspektiv,Elnät,El ut,138,El,#9D9D9D,5,,,13,12
+Globalt miljöperspektiv,Elnät,Omvandling,66,El,#9D9D9D,5,,,13,19
+Globalt miljöperspektiv,Elnät,El export,0,El,#9D9D9D,5,,North,13,27
+Globalt miljöperspektiv,Värmenät 1,Värmenät 2,9,Värme,#C4516C,1,,,7,8
+Globalt miljöperspektiv,Värmenät 2,Förluster värme,3,Förluster,#F4AA70,9,,South,8,4
+Globalt miljöperspektiv,Värmenät 2,Värme ut,21,Värme,#C4516C,1,,,8,9
+Globalt miljöperspektiv,Värme ut,Bostad & service m.m.,18,Värme,#C4516C,1,,,9,6
+Globalt miljöperspektiv,Värme ut,Industri (energiändamål),3,Värme,#C4516C,1,,,9,15
+Globalt miljöperspektiv,El ut,Bostad & service m.m.,78,El,#9D9D9D,5,,,12,6
+Globalt miljöperspektiv,El ut,Industri (energiändamål),48,El,#9D9D9D,5,,,12,15
+Globalt miljöperspektiv,El ut,Inrikes transport,12,El,#9D9D9D,5,,,12,21
+Globalt miljöperspektiv,Omvandling,Förluster omvandling,84,Förluster,#F4AA70,9,,South,19,3
+Globalt miljöperspektiv,Omvandling,Värmenät 2,6,Värme,#C4516C,1,,,19,8
+Globalt miljöperspektiv,Omvandling,Bränslenav,144,Biobränslen,#0A8744,2,,,19,22
+Globalt miljöperspektiv,Omvandling,Bränslenav,27,Vätgas / RFNBO,#00CED1,10,,,19,22
+Globalt miljöperspektiv,Omvandling,Bränslenav,3,Fossila bränslen,#7B2213,3,,,19,22
+Globalt miljöperspektiv,Bränslenav,Bränsle ut,120,Biobränslen,#0A8744,2,,,22,18
+Globalt miljöperspektiv,Bränslenav,Bränsle ut,18,Vätgas / RFNBO,#00CED1,10,,,22,18
+Globalt miljöperspektiv,Bränslenav,Bränsle ut,6,Fossila bränslen,#7B2213,3,,,22,18
+Globalt miljöperspektiv,Bränslenav,Exportnav,54,Biobränslen,#0A8744,2,,North,22,24
+Globalt miljöperspektiv,Bränslenav,Exportnav,9,Vätgas / RFNBO,#00CED1,10,,North,22,24
+Globalt miljöperspektiv,Bränslenav,Exportnav,6,Fossila bränslen,#7B2213,3,,North,22,24
+Globalt miljöperspektiv,Exportnav,Bränsle export,42,Biobränslen,#0A8744,2,South,North,24,28
+Globalt miljöperspektiv,Exportnav,Utrikes transport,12,Biobränslen,#0A8744,2,South,North,24,29
+Globalt miljöperspektiv,Exportnav,Utrikes transport,9,Vätgas / RFNBO,#00CED1,10,South,North,24,29
+Globalt miljöperspektiv,Exportnav,Utrikes transport,6,Fossila bränslen,#7B2213,3,South,North,24,29
+Globalt miljöperspektiv,Bränsle ut,Bostad & service m.m.,18,Biobränslen,#0A8744,2,,,18,6
+Globalt miljöperspektiv,Bränsle ut,Industri (energiändamål),60,Biobränslen,#0A8744,2,,,18,15
+Globalt miljöperspektiv,Bränsle ut,Industri (icke energiändamål),30,Biobränslen,#0A8744,2,,,18,26
+Globalt miljöperspektiv,Bränsle ut,Inrikes transport,12,Biobränslen,#0A8744,2,,,18,21
+Globalt miljöperspektiv,Bränsle ut,Industri (icke energiändamål),12,Vätgas / RFNBO,#00CED1,10,,,18,26
+Globalt miljöperspektiv,Bränsle ut,Inrikes transport,6,Vätgas / RFNBO,#00CED1,10,,,18,21
+Globalt miljöperspektiv,Bränsle ut,Industri (energiändamål),3,Fossila bränslen,#7B2213,3,,,18,15
+Globalt miljöperspektiv,Bränsle ut,Industri (icke energiändamål),3,Fossila bränslen,#7B2213,3,,,18,26
+Regional försörjning,Primär värme,Värmenät 1,6,Värme,#C4516C,1,,,5,7
+Regional försörjning,Kärnbränsle,Kärnkraft,165,Kärnbränsle,#EE7D48,4,,,10,11
+Regional försörjning,Primär vindkraft,Elproduktion,84,Vind,#043F4B,7,,,14,16
+Regional försörjning,Primär vattenkraft,Elproduktion,54,Vatten,#7AC8D6,6,,,17,16
+Regional försörjning,Primär solkraft,Elproduktion,9,Sol,#FCDFA6,8,,,20,16
+Regional försörjning,Biobränslen,Omvandling,165,Biobränslen,#0A8744,2,,,23,19
+Regional försörjning,Biobränslen,Bränslenav,36,Biobränslen,#0A8744,2,,,23,22
+Regional försörjning,Biobränslen,Kärnkraft,9,Biobränslen,#0A8744,2,,,23,11
+Regional försörjning,Fossila bränslen,Kärnkraft,6,Fossila bränslen,#7B2213,3,,,25,11
+Regional försörjning,Fossila bränslen,Omvandling,135,Fossila bränslen,#7B2213,3,,,25,19
+Regional försörjning,Fossila bränslen,Bränslenav,60,Fossila bränslen,#7B2213,3,,,25,22
+Regional försörjning,Kärnkraft,Förluster kärnkraft,108,Förluster,#F4AA70,9,,South,11,1
+Regional försörjning,Kärnkraft,Elnät,63,El,#9D9D9D,5,,,11,13
+Regional försörjning,Kärnkraft,Värmenät 2,9,Värme,#C4516C,1,,,11,8
+Regional försörjning,Elproduktion,Elnät,147,El,#9D9D9D,5,,,16,13
+Regional försörjning,Elnät,Förluster elnät,15,Förluster,#F4AA70,9,,South,13,2
+Regional försörjning,Elnät,Värmenät 1,3,El,#9D9D9D,5,,,13,7
+Regional försörjning,Elnät,El ut,120,El,#9D9D9D,5,,,13,12
+Regional försörjning,Elnät,Omvandling,54,El,#9D9D9D,5,,,13,19
+Regional försörjning,Elnät,El export,18,El,#9D9D9D,5,,North,13,27
+Regional försörjning,Värmenät 1,Värmenät 2,9,Värme,#C4516C,1,,,7,8
+Regional försörjning,Värmenät 2,Förluster värme,3,Förluster,#F4AA70,9,,South,8,4
+Regional försörjning,Värmenät 2,Värme ut,21,Värme,#C4516C,1,,,8,9
+Regional försörjning,Värme ut,Bostad & service m.m.,18,Värme,#C4516C,1,,,9,6
+Regional försörjning,Värme ut,Industri (energiändamål),3,Värme,#C4516C,1,,,9,15
+Regional försörjning,El ut,Bostad & service m.m.,69,El,#9D9D9D,5,,,12,6
+Regional försörjning,El ut,Industri (energiändamål),39,El,#9D9D9D,5,,,12,15
+Regional försörjning,El ut,Inrikes transport,12,El,#9D9D9D,5,,,12,21
+Regional försörjning,Omvandling,Förluster omvandling,105,Förluster,#F4AA70,9,,South,19,3
+Regional försörjning,Omvandling,Värmenät 2,6,Värme,#C4516C,1,,,19,8
+Regional försörjning,Omvandling,Bränslenav,126,Biobränslen,#0A8744,2,,,19,22
+Regional försörjning,Omvandling,Bränslenav,18,Vätgas / RFNBO,#00CED1,10,,,19,22
+Regional försörjning,Omvandling,Bränslenav,99,Fossila bränslen,#7B2213,3,,,19,22
+Regional försörjning,Bränslenav,Bränsle ut,108,Biobränslen,#0A8744,2,,,22,18
+Regional försörjning,Bränslenav,Bränsle ut,12,Vätgas / RFNBO,#00CED1,10,,,22,18
+Regional försörjning,Bränslenav,Bränsle ut,114,Fossila bränslen,#7B2213,3,,,22,18
+Regional försörjning,Bränslenav,Exportnav,54,Biobränslen,#0A8744,2,,North,22,24
+Regional försörjning,Bränslenav,Exportnav,6,Vätgas / RFNBO,#00CED1,10,,North,22,24
+Regional försörjning,Bränslenav,Exportnav,45,Fossila bränslen,#7B2213,3,,North,22,24
+Regional försörjning,Exportnav,Bränsle export,42,Biobränslen,#0A8744,2,South,North,24,28
+Regional försörjning,Exportnav,Utrikes transport,12,Biobränslen,#0A8744,2,South,North,24,29
+Regional försörjning,Exportnav,Utrikes transport,6,Vätgas / RFNBO,#00CED1,10,South,North,24,29
+Regional försörjning,Exportnav,Utrikes transport,45,Fossila bränslen,#7B2213,3,South,North,24,29
+Regional försörjning,Bränsle ut,Bostad & service m.m.,18,Biobränslen,#0A8744,2,,,18,6
+Regional försörjning,Bränsle ut,Industri (energiändamål),54,Biobränslen,#0A8744,2,,,18,15
+Regional försörjning,Bränsle ut,Industri (icke energiändamål),24,Biobränslen,#0A8744,2,,,18,26
+Regional försörjning,Bränsle ut,Inrikes transport,12,Biobränslen,#0A8744,2,,,18,21
+Regional försörjning,Bränsle ut,Industri (icke energiändamål),9,Vätgas / RFNBO,#00CED1,10,,,18,26
+Regional försörjning,Bränsle ut,Inrikes transport,3,Vätgas / RFNBO,#00CED1,10,,,18,21
+Regional försörjning,Bränsle ut,Industri (energiändamål),75,Fossila bränslen,#7B2213,3,,,18,15
+Regional försörjning,Bränsle ut,Industri (icke energiändamål),39,Fossila bränslen,#7B2213,3,,,18,26
+Internationell tillväxt,Primär värme,Värmenät 1,6,Värme,#C4516C,1,,,5,7
+Internationell tillväxt,Kärnbränsle,Kärnkraft,180,Kärnbränsle,#EE7D48,4,,,10,11
+Internationell tillväxt,Primär vindkraft,Elproduktion,120,Vind,#043F4B,7,,,14,16
+Internationell tillväxt,Primär vattenkraft,Elproduktion,60,Vatten,#7AC8D6,6,,,17,16
+Internationell tillväxt,Primär solkraft,Elproduktion,12,Sol,#FCDFA6,8,,,20,16
+Internationell tillväxt,Biobränslen,Omvandling,165,Biobränslen,#0A8744,2,,,23,19
+Internationell tillväxt,Biobränslen,Bränslenav,36,Biobränslen,#0A8744,2,,,23,22
+Internationell tillväxt,Biobränslen,Kärnkraft,9,Biobränslen,#0A8744,2,,,23,11
+Internationell tillväxt,Fossila bränslen,Kärnkraft,6,Fossila bränslen,#7B2213,3,,,25,11
+Internationell tillväxt,Fossila bränslen,Omvandling,150,Fossila bränslen,#7B2213,3,,,25,19
+Internationell tillväxt,Fossila bränslen,Bränslenav,66,Fossila bränslen,#7B2213,3,,,25,22
+Internationell tillväxt,Kärnkraft,Förluster kärnkraft,120,Förluster,#F4AA70,9,,South,11,1
+Internationell tillväxt,Kärnkraft,Elnät,66,El,#9D9D9D,5,,,11,13
+Internationell tillväxt,Kärnkraft,Värmenät 2,9,Värme,#C4516C,1,,,11,8
+Internationell tillväxt,Elproduktion,Elnät,192,El,#9D9D9D,5,,,16,13
+Internationell tillväxt,Elnät,Förluster elnät,18,Förluster,#F4AA70,9,,South,13,2
+Internationell tillväxt,Elnät,Värmenät 1,3,El,#9D9D9D,5,,,13,7
+Internationell tillväxt,Elnät,El ut,162,El,#9D9D9D,5,,,13,12
+Internationell tillväxt,Elnät,Omvandling,60,El,#9D9D9D,5,,,13,19
+Internationell tillväxt,Elnät,El export,15,El,#9D9D9D,5,,North,13,27
+Internationell tillväxt,Värmenät 1,Värmenät 2,9,Värme,#C4516C,1,,,7,8
+Internationell tillväxt,Värmenät 2,Förluster värme,3,Förluster,#F4AA70,9,,South,8,4
+Internationell tillväxt,Värmenät 2,Värme ut,21,Värme,#C4516C,1,,,8,9
+Internationell tillväxt,Värme ut,Bostad & service m.m.,18,Värme,#C4516C,1,,,9,6
+Internationell tillväxt,Värme ut,Industri (energiändamål),3,Värme,#C4516C,1,,,9,15
+Internationell tillväxt,El ut,Bostad & service m.m.,90,El,#9D9D9D,5,,,12,6
+Internationell tillväxt,El ut,Industri (energiändamål),57,El,#9D9D9D,5,,,12,15
+Internationell tillväxt,El ut,Inrikes transport,15,El,#9D9D9D,5,,,12,21
+Internationell tillväxt,Omvandling,Förluster omvandling,114,Förluster,#F4AA70,9,,South,19,3
+Internationell tillväxt,Omvandling,Värmenät 2,6,Värme,#C4516C,1,,,19,8
+Internationell tillväxt,Omvandling,Bränslenav,132,Biobränslen,#0A8744,2,,,19,22
+Internationell tillväxt,Omvandling,Bränslenav,24,Vätgas / RFNBO,#00CED1,10,,,19,22
+Internationell tillväxt,Omvandling,Bränslenav,99,Fossila bränslen,#7B2213,3,,,19,22
+Internationell tillväxt,Bränslenav,Bränsle ut,114,Biobränslen,#0A8744,2,,,22,18
+Internationell tillväxt,Bränslenav,Bränsle ut,15,Vätgas / RFNBO,#00CED1,10,,,22,18
+Internationell tillväxt,Bränslenav,Bränsle ut,120,Fossila bränslen,#7B2213,3,,,22,18
+Internationell tillväxt,Bränslenav,Exportnav,54,Biobränslen,#0A8744,2,,North,22,24
+Internationell tillväxt,Bränslenav,Exportnav,9,Vätgas / RFNBO,#00CED1,10,,North,22,24
+Internationell tillväxt,Bränslenav,Exportnav,45,Fossila bränslen,#7B2213,3,,North,22,24
+Internationell tillväxt,Exportnav,Bränsle export,42,Biobränslen,#0A8744,2,South,North,24,28
+Internationell tillväxt,Exportnav,Utrikes transport,12,Biobränslen,#0A8744,2,South,North,24,29
+Internationell tillväxt,Exportnav,Utrikes transport,9,Vätgas / RFNBO,#00CED1,10,South,North,24,29
+Internationell tillväxt,Exportnav,Utrikes transport,45,Fossila bränslen,#7B2213,3,South,North,24,29
+Internationell tillväxt,Bränsle ut,Bostad & service m.m.,18,Biobränslen,#0A8744,2,,,18,6
+Internationell tillväxt,Bränsle ut,Industri (energiändamål),57,Biobränslen,#0A8744,2,,,18,15
+Internationell tillväxt,Bränsle ut,Industri (icke energiändamål),27,Biobränslen,#0A8744,2,,,18,26
+Internationell tillväxt,Bränsle ut,Inrikes transport,12,Biobränslen,#0A8744,2,,,18,21
+Internationell tillväxt,Bränsle ut,Industri (icke energiändamål),9,Vätgas / RFNBO,#00CED1,10,,,18,26
+Internationell tillväxt,Bränsle ut,Inrikes transport,6,Vätgas / RFNBO,#00CED1,10,,,18,21
+Internationell tillväxt,Bränsle ut,Industri (energiändamål),78,Fossila bränslen,#7B2213,3,,,18,15
+Internationell tillväxt,Bränsle ut,Industri (icke energiändamål),42,Fossila bränslen,#7B2213,3,,,18,26
+2025 Statistik,Primär värme,Värmenät 1,6,Värme,#C4516C,1,,,5,7
+2025 Statistik,Kärnbränsle,Kärnkraft,165,Kärnbränsle,#EE7D48,4,,,10,11
+2025 Statistik,Primär vindkraft,Elproduktion,45,Vind,#043F4B,7,,,14,16
+2025 Statistik,Primär vattenkraft,Elproduktion,60,Vatten,#7AC8D6,6,,,17,16
+2025 Statistik,Primär solkraft,Elproduktion,3,Sol,#FCDFA6,8,,,20,16
+2025 Statistik,Biobränslen,Omvandling,120,Biobränslen,#0A8744,2,,,23,19
+2025 Statistik,Biobränslen,Bränslenav,75,Biobränslen,#0A8744,2,,,23,22
+2025 Statistik,Biobränslen,Kärnkraft,9,Biobränslen,#0A8744,2,,,23,11
+2025 Statistik,Fossila bränslen,Kärnkraft,6,Fossila bränslen,#7B2213,3,,,25,11
+2025 Statistik,Fossila bränslen,Omvandling,225,Fossila bränslen,#7B2213,3,,,25,19
+2025 Statistik,Fossila bränslen,Bränslenav,105,Fossila bränslen,#7B2213,3,,,25,22
+2025 Statistik,Kärnkraft,Förluster kärnkraft,108,Förluster,#F4AA70,9,,South,11,1
+2025 Statistik,Kärnkraft,Elnät,63,El,#9D9D9D,5,,,11,13
+2025 Statistik,Kärnkraft,Värmenät 2,9,Värme,#C4516C,1,,,11,8
+2025 Statistik,Elproduktion,Elnät,108,El,#9D9D9D,5,,,16,13
+2025 Statistik,Elnät,Förluster elnät,12,Förluster,#F4AA70,9,,South,13,2
+2025 Statistik,Elnät,Värmenät 1,3,El,#9D9D9D,5,,,13,7
+2025 Statistik,Elnät,El ut,105,El,#9D9D9D,5,,,13,12
+2025 Statistik,Elnät,Omvandling,36,El,#9D9D9D,5,,,13,19
+2025 Statistik,Elnät,El export,15,El,#9D9D9D,5,,North,13,27
+2025 Statistik,Värmenät 1,Värmenät 2,9,Värme,#C4516C,1,,,7,8
+2025 Statistik,Värmenät 2,Förluster värme,3,Förluster,#F4AA70,9,,South,8,4
+2025 Statistik,Värmenät 2,Värme ut,21,Värme,#C4516C,1,,,8,9
+2025 Statistik,Värme ut,Bostad & service m.m.,18,Värme,#C4516C,1,,,9,6
+2025 Statistik,Värme ut,Industri (energiändamål),3,Värme,#C4516C,1,,,9,15
+2025 Statistik,El ut,Bostad & service m.m.,60,El,#9D9D9D,5,,,12,6
+2025 Statistik,El ut,Industri (energiändamål),33,El,#9D9D9D,5,,,12,15
+2025 Statistik,El ut,Inrikes transport,12,El,#9D9D9D,5,,,12,21
+2025 Statistik,Omvandling,Förluster omvandling,90,Förluster,#F4AA70,9,,South,19,3
+2025 Statistik,Omvandling,Värmenät 2,6,Värme,#C4516C,1,,,19,8
+2025 Statistik,Omvandling,Bränslenav,105,Biobränslen,#0A8744,2,,,19,22
+2025 Statistik,Omvandling,Bränslenav,0,Vätgas / RFNBO,#00CED1,10,,,19,22
+2025 Statistik,Omvandling,Bränslenav,180,Fossila bränslen,#7B2213,3,,,19,22
+2025 Statistik,Bränslenav,Bränsle ut,126,Biobränslen,#0A8744,2,,,22,18
+2025 Statistik,Bränslenav,Bränsle ut,0,Vätgas / RFNBO,#00CED1,10,,,22,18
+2025 Statistik,Bränslenav,Bränsle ut,210,Fossila bränslen,#7B2213,3,,,22,18
+2025 Statistik,Bränslenav,Exportnav,54,Biobränslen,#0A8744,2,,North,22,24
+2025 Statistik,Bränslenav,Exportnav,0,Vätgas / RFNBO,#00CED1,10,,North,22,24
+2025 Statistik,Bränslenav,Exportnav,75,Fossila bränslen,#7B2213,3,,North,22,24
+2025 Statistik,Exportnav,Bränsle export,45,Biobränslen,#0A8744,2,South,North,24,28
+2025 Statistik,Exportnav,Utrikes transport,9,Biobränslen,#0A8744,2,South,North,24,29
+2025 Statistik,Exportnav,Utrikes transport,0,Vätgas / RFNBO,#00CED1,10,South,North,24,29
+2025 Statistik,Exportnav,Utrikes transport,75,Fossila bränslen,#7B2213,3,South,North,24,29
+2025 Statistik,Bränsle ut,Bostad & service m.m.,18,Biobränslen,#0A8744,2,,,18,6
+2025 Statistik,Bränsle ut,Industri (energiändamål),60,Biobränslen,#0A8744,2,,,18,15
+2025 Statistik,Bränsle ut,Industri (icke energiändamål),36,Biobränslen,#0A8744,2,,,18,26
+2025 Statistik,Bränsle ut,Inrikes transport,12,Biobränslen,#0A8744,2,,,18,21
+2025 Statistik,Bränsle ut,Industri (icke energiändamål),0,Vätgas / RFNBO,#00CED1,10,,,18,26
+2025 Statistik,Bränsle ut,Inrikes transport,0,Vätgas / RFNBO,#00CED1,10,,,18,21
+2025 Statistik,Bränsle ut,Industri (energiändamål),135,Fossila bränslen,#7B2213,3,,,18,15
+2025 Statistik,Bränsle ut,Industri (icke energiändamål),75,Fossila bränslen,#7B2213,3,,,18,26

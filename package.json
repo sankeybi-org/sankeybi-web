@@ -1,0 +1,35 @@
+{
+  "name": "sankeybi-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SankeyBI web app: import data, map fields, design and export flow diagrams. Runs entirely in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "predev": "node scripts/build-embed.mjs --if-missing",
+    "build": "vite build",
+    "prebuild": "node scripts/build-embed.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "pretest": "node scripts/build-embed.mjs --if-missing",
+    "build:embed": "node scripts/build-embed.mjs",
+    "test:embed": "vite-node scripts/serve-export.ts",
+    "sync-engine": "node scripts/sync-engine.mjs",
+    "check-engine": "node scripts/sync-engine.mjs --check"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "powerbi-visuals-utils-formattingmodel": "6.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "less": "^4.9.1",
+    "linkedom": "^0.18.5",
+    "powerbi-visuals-api": "^5.11.1",
+    "typescript": "5.5.4",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
