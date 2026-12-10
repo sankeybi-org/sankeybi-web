@@ -146,14 +146,19 @@ function panel(): HTMLElement {
     if (tab === "paste") { return pastePanel(); }
     if (tab === "url") { return urlPanel(); }
     if (tab === "project") { return projectPanel(); }
-    return h("div", { class: "samples" }, ...SAMPLES.map(s =>
-        h("button", {
-            class: "sample", type: "button", onClick: () => {
-                stopPolling();
-                loadSample(s);
-                dialog?.close();
-            }
-        }, h("b", {}, s.title), h("span", {}, s.about))));
+    const group = (title: string, note: string, kind: "raw" | "design"): HTMLElement => h("section", { class: "sample-group" },
+        h("h3", {}, title), h("p", { class: "help" }, note),
+        h("div", { class: "samples" }, ...SAMPLES.filter(s => s.kind === kind).map(s =>
+            h("button", {
+                class: "sample", type: "button", onClick: () => {
+                    stopPolling();
+                    loadSample(s);
+                    dialog?.close();
+                }
+            }, h("b", {}, s.title), h("span", {}, s.about)))));
+    return h("div", {},
+        group("Raw data", "Just the table. Map the fields and design the diagram yourself.", "raw"),
+        group("Finished designs", "The same kind of data with the layout already done, to see what a finished diagram looks like.", "design"));
 }
 
 function filePanel(): HTMLElement {

@@ -14,7 +14,7 @@ detected and the first rows before you accept it; the fifth, **Project**, opens 
 | File | CSV, TSV, text, JSON | Drop it anywhere on the page, or choose it. Files over 1 MB are parsed in a Worker. Limit 25 MB. |
 | Paste | Cells copied from Excel (tab-separated), CSV or JSON text | Detected as you type. |
 | Data URL | JSON or CSV served over https | Optional refresh every 10 s to 5 min. |
-| Samples | Three bundled data sets (Load demo data on the start page opens them) | Loads at once. |
+| Samples | Three raw data sets and one finished design (Load demo data on the start page opens them) | Loads at once. |
 | Project | A saved `.sankeybi.json` | Opens the whole diagram; see the project file. |
 
 **CSV** is read with a quote-aware parser (quoted cells, doubled quotes, line breaks inside cells).

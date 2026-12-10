@@ -1,36 +1,70 @@
-// Sample data bundled with the app, so a first visit can show a diagram without a file.
+// Sample data bundled with the app, so a first visit can show a diagram without a file. Two kinds: raw data
+// (a table to map and design yourself) and finished designs (a table with a saved layout, as a starting point).
 
 import { importText } from "../data/importers";
 import type { Filter } from "../data/filters";
-import { loadImport, setFilters } from "./state";
+import { parseLayoutFile } from "../engine/layoutFile";
+import { loadImport, setFilters, store } from "./state";
 
 const files = import.meta.glob("./samples/*.csv", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const layouts = import.meta.glob("./samples/*.layout.json", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 
-interface About { title: string; about: string; order: number; filters?: Filter[] }
+export type SampleKind = "raw" | "design";
 
-const ABOUT: Record<string, About> = {
-    SankeyBIExampleData: {
-        title: "Energy system, two scenarios", order: 0,
-        about: "Detailed fuel types, ports and ordering set in the data. Starts on the Baseline scenario; change the Scenario filter to compare.",
-        filters: [{ column: "Scenario", kind: "values", include: ["Baseline"] }]
-    },
-    SankeyBIExampleDataSimple: { title: "Energy system, one scenario", about: "A national energy flow with a loop: electricity from combined heat and power back into the grid.", order: 1 },
-    SankeyBIExampleDataStarter: { title: "Starter: fruit supply chain", about: "A small example to learn the fields: an orchard and a plantation supply a shop and a warehouse.", order: 2 }
+export interface Sample {
+    id: string; kind: SampleKind; title: string; about: string; csv: string;
+    filters?: Filter[];
+    /** A layout file (the text the "Show layout file" panel gives): where the nodes and routes sit. */
+    layout?: string;
+    /** Format settings that differ from the defaults, by `card.setting` key. */
+    settings?: Record<string, string | number | boolean>;
+}
+
+const fileText = (all: Record<string, string>, name: string): string => {
+    const hit = Object.entries(all).find(([path]) => path.endsWith(`/${name}`));
+    if (!hit) { throw new Error(`Sample file ${name} is missing.`); }
+    return hit[1];
 };
 
-export interface Sample { id: string; title: string; about: string; csv: string; filters?: Filter[] }
+const BASELINE: Filter[] = [{ column: "Scenario", kind: "values", include: ["Baseline"] }];
 
-export const SAMPLES: Sample[] = Object.entries(files)
-    .map(([path, csv]) => {
-        const id = path.split("/").pop()!.replace(/\.csv$/, "");
-        const meta = ABOUT[id] ?? { title: id.replace(/_/g, " "), about: "", order: 99 };
-        return { id, title: meta.title, about: meta.about, csv, filters: meta.filters, order: meta.order };
-    })
-    .sort((a, b) => a.order - b.order)
-    .map(({ order: _order, ...rest }) => rest);
+export const SAMPLES: Sample[] = [
+    {
+        id: "SankeyBIExampleData", kind: "raw", title: "Energy system, two scenarios",
+        about: "Detailed fuel types, ports and ordering set in the data. Starts on the Baseline scenario; change the Scenario filter to compare.",
+        csv: fileText(files, "SankeyBIExampleData.csv"), filters: BASELINE
+    },
+    {
+        id: "SankeyBIExampleDataSimple", kind: "raw", title: "Energy system, one scenario",
+        about: "A national energy flow with a loop: electricity from combined heat and power back into the grid.",
+        csv: fileText(files, "SankeyBIExampleDataSimple.csv")
+    },
+    {
+        id: "SankeyBIExampleDataStarter", kind: "raw", title: "Starter: fruit supply chain",
+        about: "A small example to learn the fields: an orchard and a plantation supply a shop and a warehouse.",
+        csv: fileText(files, "SankeyBIExampleDataStarter.csv")
+    },
+    {
+        id: "SankeyBIExampleDesignSimple", kind: "design", title: "Energy system, finished design",
+        about: "The one-scenario energy data with every node and route placed by hand. Switch to Edit to move things.",
+        csv: fileText(files, "SankeyBIExampleDataSimple.csv"), layout: fileText(layouts, "SankeyBIExampleDesignSimple.layout.json"),
+        settings: {
+            "legend.position": "Left", "numbers.units": "TWh", "numbers.autoDecimals": false,
+            "labels.terminalLabelsOnly": true, "labels.showNodeTotals": true
+        }
+    }
+];
 
-/** Opens a sample as the current data, with the filters it starts with. */
+/** Opens a sample as the current data, with the filters and layout it starts with. */
 export function loadSample(sample: Sample): void {
     loadImport(importText(sample.csv), { kind: "sample", name: sample.title });
     if (sample.filters) { setFilters(sample.filters); }
+    if (sample.settings) { store.set({ settings: { ...sample.settings } }); }
+    if (sample.layout) {
+        const read = parseLayoutFile(sample.layout);
+        if (read.contents) {
+            const { nodes, routes, grid, edits } = read.contents;
+            store.set({ nodePositions: nodes, routeOverrides: routes, gridWindow: grid, nodeEdits: edits, arrangeNext: false });
+        }
+    }
 }

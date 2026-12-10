@@ -189,6 +189,9 @@ input.text { width: 100%; height: 34px; border: 1px solid var(--line); border-ra
 .summary .ok { color: var(--petrol); font-weight: 600; }
 .summary .err { color: var(--danger); font-weight: 600; }
 .summary .warn { color: var(--warn-text); }
+.sample-group h3 { margin: 14px 0 2px; font-size: 13px; }
+.sample-group:first-child h3 { margin-top: 0; }
+.sample-group .help { margin: 0 0 8px; }
 .samples { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
 .sample { text-align: left; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
 .sample:hover { border-color: var(--teal); }
