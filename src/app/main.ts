@@ -1,7 +1,11 @@
 import "../web/shim";
 import "./app.css";
+import { applyTheme, toggleTheme, watchTheme } from "./theme";
+applyTheme();
+watchTheme();
 import "../engine/visual.less";
 import logo from "../assets/icon.svg";
+import logoDark from "../assets/icon-dark.svg";
 import { h, icon, ICONS } from "./dom";
 import { isShown, mountPanels, onPanelsChange, togglePanel } from "./panels";
 import { mountSide } from "./fieldPanel";
@@ -13,6 +17,21 @@ import { heavy, openExport } from "./exportDialog";
 import { store } from "./state";
 import { watchStaleRadii } from "./editing";
 
+/** The same half-filled circle the website uses. */
+function themeIcon(): SVGSVGElement {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    for (const [k, v] of Object.entries({ viewBox: "0 0 24 24", width: "18", height: "18", fill: "none", stroke: "currentColor", "stroke-width": "1.8", "stroke-linecap": "round", "aria-hidden": "true" })) { svg.setAttribute(k, v); }
+    const ring = document.createElementNS(ns, "circle");
+    for (const [k, v] of Object.entries({ cx: "12", cy: "12", r: "8.5" })) { ring.setAttribute(k, v); }
+    const half = document.createElementNS(ns, "path");
+    half.setAttribute("d", "M12 3.5a8.5 8.5 0 0 1 0 17z");
+    half.setAttribute("fill", "currentColor");
+    half.setAttribute("stroke", "none");
+    svg.append(ring, half);
+    return svg;
+}
+
 const SITE_GITHUB = "https://github.com/sankeybi-org/sankeybi-web";
 const app = document.getElementById("app")!;
 const side = h("aside", { class: "side", "aria-label": "Data and fields" });
@@ -22,15 +41,16 @@ const format = h("aside", { class: "format", "aria-label": "Format" });
 app.append(
     h("header", { class: "topbar" },
         h("button", { class: "btn quiet small panel-toggle", type: "button", id: "toggle-side", title: "Show or hide the data and fields panel", "aria-label": "Data and fields panel", onClick: () => togglePanel("side") }, icon(ICONS.panelLeft, 18)),
-        h("a", { class: "brand", href: "/", "aria-label": "SankeyBI home" }, h("img", { src: logo, alt: "" })),
+        h("a", { class: "brand", href: "/", "aria-label": "SankeyBI home" }, h("img", { class: "logo-light", src: logo, alt: "" }), h("img", { class: "logo-dark", src: logoDark, alt: "" })),
         h("nav", { class: "sitenav", "aria-label": "Website" },
             h("a", { href: "/#features" }, "Features"),
             h("a", { href: "/#get-started" }, "Get started"),
-            h("a", { href: "/#guide" }, "Power BI Guide"),
+            h("a", { href: "/#guide" }, "User Guide"),
             h("a", { href: "/#settings" }, "Settings reference"),
             h("a", { href: "/#faq" }, "FAQs"),
             h("a", { href: "/#support" }, "Support")),
         h("span", { class: "spacer" }),
+        h("button", { class: "btn quiet small theme-toggle", type: "button", title: "Switch between light and dark theme", "aria-label": "Switch between light and dark theme", onClick: toggleTheme }, themeIcon()),
         h("a", { class: "btn small sitelink", href: SITE_GITHUB, target: "_blank", rel: "noopener" }, "GitHub"),
         h("button", { class: "btn", type: "button", id: "export-button", title: "Save an image, embed in a web page, or save the project file", onClick: openExport }, "Export"),
         h("button", { class: "btn primary", type: "button", id: "import-button", title: "Bring in data from a file, pasted cells or a web address, or open a saved project", onClick: () => openImport() }, "Import"),
